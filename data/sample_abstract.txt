@@ -1,0 +1,7 @@
+Title: Effect of a 12-week brisk-walking programme on HbA1c in adults with type 2 diabetes (FICTIONAL study for teaching).
+Methods: Randomised controlled trial at a single hospital. 120 adults aged 40 to 65 with type 2 diabetes were assigned
+to brisk walking for 30 minutes a day, 5 days a week (n=60), or usual care (n=60), for 12 weeks.
+Results: HbA1c fell by 0.4 percentage points in the walking group and by 0.1 points in the usual-care group
+(difference 0.3 points, p=0.03). Body weight changed by less than 1 kg in both groups. No serious adverse events.
+Limitations: single centre, short follow-up, and adherence was self-reported.
+Conclusion: Brisk walking may modestly improve blood-sugar control; larger and longer studies are needed.

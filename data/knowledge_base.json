@@ -1,0 +1,12 @@
+[
+  {"id": "sugar", "source": "ADA Standards of Care (summary)",
+   "text": "Fasting blood sugar (glucose): below 100 mg/dL is normal. 100 to 125 mg/dL is prediabetes. 126 mg/dL or higher on two separate tests suggests diabetes. A doctor must confirm any diagnosis."},
+  {"id": "bp", "source": "ACC/AHA 2017 blood pressure guideline (summary)",
+   "text": "Blood pressure: normal is below 120/80 mmHg. Elevated is 120-129 systolic with diastolic below 80. Stage 1 hypertension is 130-139 systolic or 80-89 diastolic. Stage 2 is 140/90 or higher."},
+  {"id": "heart", "source": "Heart attack warning signs (public health summary)",
+   "text": "Warning signs of a heart attack: chest pain or pressure, pain spreading to the arm, jaw, neck or back, shortness of breath, cold sweat, nausea or light-headedness. Call emergency services immediately (India: 112, or 108 for an ambulance)."},
+  {"id": "missed_dose", "source": "Patient medicine leaflet guidance (summary)",
+   "text": "Missed a dose: most medicine leaflets say take it as soon as you remember, unless it is nearly time for the next dose. Never take a double dose to make up for a missed one. Ask your pharmacist or doctor."},
+  {"id": "clinic_lab", "source": "City Care Clinic patient info sheet (fictional)",
+   "text": "City Care Clinic laboratory: fasting blood test samples are collected from 7:45 AM to 10:15 AM, Monday to Saturday. Fast for 10 to 12 hours before the test; plain water is allowed. Reports are ready by 6:00 PM the same day."}
+]
